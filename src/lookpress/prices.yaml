@@ -1,0 +1,26 @@
+# USD per output image (or per operation for post-processing), by provider.
+# Used for cost estimates before generating, and as the actual cost for providers
+# that do not report it (xAI direct, Stability, fal.ai). OpenRouter reports `usage.cost`.
+# Sources: spike run 2026-11-14 (spikes/FINDINGS.md). Entries marked "estimate" are unverified.
+openrouter:
+  google/gemini-nano-banana-2.1: 0.052
+  x-ai/grok-imagine-image-2.0: 0.08
+  openai/gpt-image-2: 0.21
+  black-forest-labs/flux-3-image: 0.10
+  recraft/recraft-v4.1-pro-vector: 0.30
+  bytedance-seed/seedream-5-5: 0.035
+  qwen/qwen-image-3: 0.03
+xai:
+  grok-imagine-image-2.0: 0.02 # estimate: xAI direct returns no usage; confirm price
+stability:
+  # 1 credit = 0.01 USD. Credit counts are estimates; confirm on the Stability pricing page.
+  stable-image-core: 0.03
+  stable-image-ultra: 0.08
+  remove-background: 0.05
+  upscale-fast: 0.02
+  upscale-conservative: 0.40
+fal:
+  fal-ai/z-image/turbo: 0.02 # estimate: ~0.005 USD/MP at 2048x2048
+  fal-ai/nano-banana-pro/edit: 0.15
+  fal-ai/birefnet/v2: 0.01 # serverless background removal
+  fal-ai/esrgan: 0.02 # serverless 4x upscaling # fal pricing page, 1K/2K output (4K bills double)

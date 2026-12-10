@@ -1,0 +1,29 @@
+# DTF (direct-to-film) transfer. Models never deliver reliable native transparency:
+# generate on a solid plain background, then remove it, harden the alpha and validate.
+id: dtf
+name: DTF transfer
+module: printing
+description: Transparent PNG with hard alpha edges, ready for DTF printing.
+dpi: 300
+format: png
+color_mode: RGBA
+transparency: required
+aspect_ratio: "1:1"
+min_long_side_px: 4500
+prompt_rules:
+  - centered isolated design
+  - crisp clean edges
+  - no soft shadows
+  - no drop shadows
+  - no gradients
+  - no glow or semi-transparent effects
+  - no mockup
+  - no shirt
+prompt_suffix: solid plain white background
+post_process:
+  - remove_background
+  - upscale
+  - harden_alpha
+  - set_dpi
+  - validate
+mockup: tshirt

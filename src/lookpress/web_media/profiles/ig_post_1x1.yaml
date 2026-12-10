@@ -1,0 +1,18 @@
+# Instagram/Facebook square feed post. Text goes in the bottom band, product above it.
+id: ig_post_1x1
+name: Instagram post 1:1
+module: web_media
+description: 1080x1080 JPEG square feed post with a bottom text band.
+width_px: 1080
+height_px: 1080
+dpi: 72
+format: jpeg
+color_mode: RGB
+transparency: forbidden
+aspect_ratio: "1:1"
+layout:
+  background: "#FBFBFB"
+  safe_area: {top: 0.05, right: 0.06, bottom: 0.05, left: 0.06}
+  product_padding: 0.03
+  overlay_side: bottom
+  overlay_fraction: 0.26

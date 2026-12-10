@@ -1,0 +1,18 @@
+# Website hero banner. Text block on the left half, product on the right.
+id: banner_hero
+name: Web banner hero
+module: web_media
+description: 1920x600 WebP hero banner, text left and product right.
+width_px: 1920
+height_px: 600
+dpi: 72
+format: webp
+color_mode: RGB
+transparency: forbidden
+aspect_ratio: "16:5"
+layout:
+  background: "#FBFBFB"
+  safe_area: {top: 0.08, right: 0.05, bottom: 0.08, left: 0.05}
+  product_padding: 0.03
+  overlay_side: left
+  overlay_fraction: 0.55

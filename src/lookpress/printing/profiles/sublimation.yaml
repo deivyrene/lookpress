@@ -1,0 +1,23 @@
+# Sublimation: white is not printed, so the output must be opaque and full-bleed.
+id: sublimation
+name: Sublimation (mug wrap)
+module: printing
+description: Opaque full-bleed PNG for an 11 oz mug wrap (8.5 x 3.5 in at 300 DPI).
+width_px: 2550
+height_px: 1050
+dpi: 300
+format: png
+color_mode: RGB
+transparency: forbidden
+aspect_ratio: "17:7"
+prompt_rules:
+  - full-bleed artwork edge to edge
+  - vivid saturated colors
+  - no empty white areas
+prompt_suffix: seamless wraparound composition
+post_process:
+  - upscale
+  - resize_to_profile
+  - set_dpi
+  - validate
+mockup: mug

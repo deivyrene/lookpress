@@ -1,0 +1,18 @@
+# Instagram/Facebook feed post, portrait. Text goes in the bottom band, product above it.
+id: ig_post_4x5
+name: Instagram post 4:5
+module: web_media
+description: 1080x1350 JPEG feed post with a bottom text band.
+width_px: 1080
+height_px: 1350
+dpi: 72
+format: jpeg
+color_mode: RGB
+transparency: forbidden
+aspect_ratio: "4:5"
+layout:
+  background: "#FBFBFB"
+  safe_area: {top: 0.05, right: 0.06, bottom: 0.05, left: 0.06}
+  product_padding: 0.03
+  overlay_side: bottom
+  overlay_fraction: 0.27

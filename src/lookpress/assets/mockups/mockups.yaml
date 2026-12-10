@@ -1,0 +1,34 @@
+# Print mockups composited locally with Pillow (no AI), so the design shows up exactly.
+# Coordinates are pixels on the template canvas. `print_area` is where the design is fitted
+# (aspect ratio preserved, centered). Templates are drawn procedurally by
+# `lookpress.printing.mockups`; regenerate the PNGs with:
+#   uv run python -m lookpress.printing.mockups
+# A PNG named `<id>.png` in this folder overrides the procedural template (e.g. a real photo).
+- id: tshirt_white
+  name: T-shirt (white)
+  kind: tshirt
+  width: 1000
+  height: 1150
+  color: "#f4f4f1"
+  print_area: {x: 360, y: 250, width: 280, height: 340}
+- id: tshirt_black
+  name: T-shirt (black)
+  kind: tshirt
+  width: 1000
+  height: 1150
+  color: "#1d1d20"
+  print_area: {x: 360, y: 250, width: 280, height: 340}
+- id: tshirt_red
+  name: T-shirt (red)
+  kind: tshirt
+  width: 1000
+  height: 1150
+  color: "#b3242c"
+  print_area: {x: 360, y: 250, width: 280, height: 340}
+- id: mug_white
+  name: Mug 11 oz (white)
+  kind: mug
+  width: 1200
+  height: 1000
+  color: "#f7f7f5"
+  print_area: {x: 320, y: 320, width: 460, height: 400}

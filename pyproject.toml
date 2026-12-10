@@ -1,0 +1,49 @@
+[project]
+name = "lookpress"
+version = "1.0.0"
+description = "Open-source multi-model image studio for DTF print prep, gang sheets, and apparel product photography"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "gradio>=5",
+    "httpx>=0.27",
+    "numpy>=2.5.4",
+    "pillow>=11",
+    "pydantic>=2.8",
+    "pydantic-settings>=2.4",
+    "pyyaml>=6",
+]
+
+[project.scripts]
+lookpress = "lookpress.ui.gradio_app:main"
+lookpress-marketing = "lookpress.ui.marketing_cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "respx>=0.21",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lookpress"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = ["live: calls real paid provider APIs (excluded by default)"]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]

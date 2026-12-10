@@ -1,0 +1,19 @@
+# Instagram/Facebook story or reel cover. The top ~13% (profile bar) and bottom ~18%
+# (reply box) are covered by the app UI, so content stays inside the safe area.
+id: story
+name: Story / Reel cover 9:16
+module: web_media
+description: 1080x1920 JPEG story with UI-safe margins and a text band under the product.
+width_px: 1080
+height_px: 1920
+dpi: 72
+format: jpeg
+color_mode: RGB
+transparency: forbidden
+aspect_ratio: "9:16"
+layout:
+  background: "#FBFBFB"
+  safe_area: {top: 0.13, right: 0.07, bottom: 0.18, left: 0.07}
+  product_padding: 0.03
+  overlay_side: bottom
+  overlay_fraction: 0.3

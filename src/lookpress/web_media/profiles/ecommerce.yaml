@@ -1,0 +1,16 @@
+# Marketplace/store product photo: the real product, centered on plain white.
+# Built locally from a background-removed cut-out (no AI), so the print stays pixel-faithful.
+id: ecommerce
+name: Ecommerce product photo
+module: web_media
+description: 2000x2000 JPEG, product centered on a white background with a soft shadow.
+width_px: 2000
+height_px: 2000
+dpi: 72
+format: jpeg
+color_mode: RGB
+transparency: forbidden
+aspect_ratio: "1:1"
+layout:
+  background: "#FFFFFF"
+  product_padding: 0.08

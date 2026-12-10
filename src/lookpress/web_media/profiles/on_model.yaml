@@ -1,0 +1,17 @@
+# The real garment worn by a model (chin-down crop; studio white or a preset background), made by an AI photo edit.
+# AI edits can alter the printed text, so these images always carry a fidelity warning.
+# No prompt_rules: the image is edit-driven, its instruction comes from build_edit_instruction.
+id: on_model
+name: On-model photo
+module: web_media
+description: 1080x1350 JPEG of the garment worn by a model on white (AI edit of the real photo).
+width_px: 1080
+height_px: 1350
+dpi: 72
+format: jpeg
+color_mode: RGB
+transparency: forbidden
+aspect_ratio: "4:5"
+layout:
+  background: "#FFFFFF"
+  product_padding: 0.0

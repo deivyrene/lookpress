@@ -1,0 +1,28 @@
+# Screen printing: a few flat spot colors, high contrast, no tonal blends.
+id: screen_print
+name: Screen print
+module: printing
+description: Transparent PNG with a limited flat palette for screen printing.
+dpi: 300
+format: png
+color_mode: RGBA
+transparency: required
+aspect_ratio: "1:1"
+min_long_side_px: 4500
+prompt_rules:
+  - limited palette of at most 4 flat spot colors
+  - high contrast
+  - bold solid shapes
+  - no gradients
+  - no halftones
+  - no shadows
+  - no photographic textures
+prompt_suffix: solid plain white background
+post_process:
+  - remove_background
+  - upscale
+  - harden_alpha
+  - reduce_palette
+  - set_dpi
+  - validate
+mockup: tshirt

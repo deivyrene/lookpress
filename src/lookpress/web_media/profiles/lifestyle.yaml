@@ -1,0 +1,19 @@
+# The real product in a scene, made by an AI photo edit. AI edits can alter the printed
+# text, so these images always carry a fidelity warning.
+id: lifestyle
+name: Lifestyle scene
+module: web_media
+description: 1600x1200 JPEG of the product in a realistic context (AI edit of the real photo).
+width_px: 1600
+height_px: 1200
+dpi: 72
+format: jpeg
+color_mode: RGB
+transparency: forbidden
+aspect_ratio: "4:3"
+prompt_rules:
+  - photographic, natural light
+  - the product is the hero and fully visible
+layout:
+  background: "#F2F2F2"
+  product_padding: 0.0

@@ -1,0 +1,18 @@
+# Default brand kit shipped with Lookpress. Edit it from the "Brand Kit" tab in the UI
+# or pass your own YAML via BRAND_KIT_PATH in .env.
+#
+# colors are ordered by role: primary (text), accent (highlights, CTA), light (panels);
+# any additional colors are passed into scene prompts as the set and props palette.
+# fonts are files in lookpress/assets/fonts: display (headlines) first, then body (price, CTA, promo).
+name: Lookpress Studio
+colors:
+  - "#1C1C1E" # Charcoal (primary)
+  - "#D9468F" # Process magenta (accent)
+  - "#F7F7F5" # Off-white (light panel)
+  - "#52525B" # Slate
+  - "#E4E4E7" # Mist
+fonts:
+  - LilitaOne-Regular.ttf
+  - Poppins-SemiBold.ttf
+tone: clean, modern apparel
+logo_path: null
